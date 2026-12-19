@@ -3,7 +3,7 @@
 
 **My v2x GUI** is a GUI deigned for video2x video tool.
 
-![My v2x GUI](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/images/myv2xguie.zip)
+![My v2x GUI](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/images/myv2xguie.jpg)
 
 ### INSTALLATION
 [Download archive](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/myv2xgui.zip).
