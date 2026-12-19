@@ -2,8 +2,8 @@
 [Vers la page d'accueil en Français ](https://github.com/bb84000/myv2xgui/wiki/Accueil)
 
 **My v2x GUI** is a GUI deigned for video2x video tool.
-https://github.com/bb84000/myv2xgui/blob/main/images/myv2xguie.jpg
-![My v2x GUI](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/myv2xgui.zip)
+
+![My v2x GUI](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/myv2xguie.zip)
 
 ### INSTALLATION
 [Download archive](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/images/myv2xguie.jpg).
