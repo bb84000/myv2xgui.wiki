@@ -1,10 +1,10 @@
 # My v2x GUI
-[Vers la page d'accueil en Français ](https://github.com/bb84000/myv2xgui/wiki/Accueil)
+[Vers la page d'accueil en Anglais ](https://github.com/bb84000/myv2xgui/wiki)
 
-**My v2x GUI** is a GUI deigned for video2x video tool.
+**My v2x GUI** est un GUI développé pour l'outil vidéo video2x.
 
-![My v2x GUI](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/images/myv2xguie.jpg)
+![My v2x GUI](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/images/myv2xguif.jpg)
 
 ### INSTALLATION
-[Download archive](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/myv2xgui.zip).
-After the download, unlock the zip file (rigth click on the file in **File Explorer**, in the menu, left click on "**Properties**", check the "**Unlock**" case and click the "**OK**" button. Extract and run **InstallMailInBox.exe**.  If the system informs you that application is not verified by Microsoft, click the button or the link allowing to bypass, then follow instructions of the setup program.
+[Télécharger l'archive](https://github.com/bb84000/myv2xgui/raw/refs/heads/main/myv2xgui.zip).
+Après le téléchargement, décompressez le fichier zip (clic droit sur le fichier dans l'**Explorateur de fichiers**, puis dans le menu contextuel, clic gauche sur **Propriétés**, cochez la case **Déverrouiller** et cliquez sur le bouton **OK**). Extrayez et exécutez **InstallMailInBox.exe**. Si le système vous informe que l'application n'est pas vérifiée par Microsoft, cliquez sur le bouton ou le lien permettant de contourner cette vérification, puis suivez les instructions du programme d'installation.
